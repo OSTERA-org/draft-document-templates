@@ -1,0 +1,36 @@
+# ------------------------------------------------------------
+# LaTeX build files (XeLaTeX, LuaLaTeX, and Biber)
+# ------------------------------------------------------------
+
+# Core LaTeX files
+*.aux
+*.log
+*.out
+*.toc
+*.xdv
+
+# Lists of Illustrations (tables, figures, equations, listings, and code)
+*.lot
+*.lof
+*.loe
+*.lol
+*.loc
+
+# Biber and biblatex
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+
+# Editor and build tool files (latexmk, SyncTeX, and others)
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.synctex(busy)
+
+# Compiled output
+*.pdf
+
+# Operating system files
+.DS_Store
+Thumbs.db
