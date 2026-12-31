@@ -1,0 +1,21 @@
+# Checks, on every pull request and every push to main, that the LaTeX
+# templates have the same official text as official-text/. It runs the same
+# command as a person does, which is make check.
+
+name: Check official text
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: make check
