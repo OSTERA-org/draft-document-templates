@@ -518,6 +518,7 @@
   \hline\noalign{\vspace{6pt}}
   \OSTMetaLabel{Category} & \DocCategory \\
   \OSTMetaLabel{Document Number} & \DocNumber \\
+  \OSTMetaLabel{Version} & \DocVersion \\
   \OSTMetaLabel{Publication Date} & \DocPublicationDate \\
   \OSTMetaLabel{Working Group} & \DocWG \\
   \OSTMetaLabel{Authors} &
